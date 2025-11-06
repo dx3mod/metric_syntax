@@ -1,0 +1,7 @@
+(library
+ (name metrics_ppx)
+ (package metric)
+ (kind ppx_rewriter)
+ (libraries ppxlib)
+ (preprocess
+  (pps ppxlib.metaquot)))

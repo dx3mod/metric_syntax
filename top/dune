@@ -1,0 +1,6 @@
+(library
+ (name metric_top)
+ (package metric)
+ (modes byte)
+ (wrapped false)
+ (libraries compiler-libs.common))
